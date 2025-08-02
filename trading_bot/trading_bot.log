@@ -1,0 +1,262 @@
+2025-08-01 22:39:00,718 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 22:39:00,721 - TradingBotOrchestrator - ERROR - Error in orchestrator startup: 'fetch_interval_seconds'
+2025-08-01 22:39:00,722 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:39:01,722 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:39:01,722 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:39:01,722 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:40:46,978 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 22:40:46,981 - TradingBotOrchestrator - ERROR - Error in orchestrator startup: 'fetch_interval_seconds'
+2025-08-01 22:40:46,984 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:40:47,986 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:40:47,987 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:40:47,989 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:41:56,496 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 22:41:56,500 - TradingBotOrchestrator - ERROR - Error in orchestrator startup: 'fetch_interval_seconds'
+2025-08-01 22:41:56,502 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:41:57,505 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:41:57,505 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:41:57,507 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:43:08,078 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 22:43:08,082 - TradingBotOrchestrator - ERROR - Error in orchestrator startup: 'fetch_interval_seconds'
+2025-08-01 22:43:08,082 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:43:09,084 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:43:09,085 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 22:43:09,086 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 22:45:07,870 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 22:45:08,387 - TradingBotOrchestrator - INFO - Data subscriptions setup complete
+2025-08-01 22:45:08,392 - TradingBotOrchestrator - INFO - Starting orchestration loop...
+2025-08-01 22:45:08,393 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 0
+2025-08-01 22:46:10,649 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:47:15,177 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:48:19,729 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:49:24,581 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:50:29,520 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:51:34,744 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:52:40,493 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:53:43,381 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:54:48,518 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:55:53,684 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:56:58,881 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:58:04,237 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 22:59:09,545 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:00:14,879 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:01:17,539 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:02:22,541 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:03:29,133 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:04:35,596 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:05:06,932 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-01 23:05:42,115 - TradingBotOrchestrator - INFO - Orchestration loop ended
+2025-08-01 23:05:42,115 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 23:05:42,847 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 23:08:29,662 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 23:08:29,662 - TradingBotOrchestrator - ERROR - Error in orchestrator startup: 'backup_start_hour'
+2025-08-01 23:08:29,662 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 23:08:29,663 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 23:08:29,663 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-01 23:08:29,663 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-01 23:12:11,187 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-01 23:12:11,806 - TradingBotOrchestrator - INFO - Data subscriptions setup complete
+2025-08-01 23:12:11,807 - TradingBotOrchestrator - INFO - Starting orchestration loop...
+2025-08-01 23:12:11,807 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 0
+2025-08-01 23:13:17,869 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:14:24,453 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:15:27,814 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:16:33,822 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:17:39,268 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:18:44,755 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:19:50,268 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:20:55,801 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:22:01,338 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:23:04,110 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:24:09,943 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:25:15,850 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:26:21,721 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:27:27,666 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:28:33,933 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:29:40,206 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:30:43,566 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:31:50,121 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:32:56,488 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:34:02,120 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:35:06,950 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:36:12,614 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:37:19,093 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:38:22,055 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:39:27,810 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:40:33,498 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:41:39,203 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:42:44,932 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:43:50,668 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:44:56,415 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:46:02,968 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:47:06,223 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:48:12,161 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:49:18,647 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:50:25,316 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:51:31,880 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:52:38,238 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:53:44,255 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:54:47,817 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:55:54,179 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:57:00,588 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:58:07,120 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-01 23:59:13,397 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:00:19,256 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:01:25,258 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:02:28,472 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:03:34,838 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:04:41,285 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:05:47,710 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:06:54,152 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:08:00,604 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:09:07,298 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:10:10,618 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:11:18,599 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:12:25,414 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:13:32,035 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:14:35,430 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:15:41,914 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:16:47,781 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:17:53,955 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:19:00,445 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:20:07,353 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:21:13,118 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:22:15,976 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:23:21,971 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:24:28,255 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:25:34,654 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:26:41,079 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:27:47,520 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:28:53,927 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:29:57,146 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:31:03,924 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:32:10,489 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:33:17,224 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:34:24,033 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:35:30,469 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:36:36,906 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:37:40,032 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:38:46,450 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:39:52,919 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:40:59,468 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:42:06,027 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:43:12,279 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:44:18,109 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:45:21,040 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:46:27,082 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:47:34,017 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:48:40,634 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:49:47,269 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:50:53,830 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:52:00,482 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:53:03,940 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:54:10,791 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:55:15,438 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:56:19,503 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:57:21,690 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:58:24,042 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 00:59:28,448 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:00:33,274 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:01:38,316 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:02:40,639 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:03:45,273 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:04:50,615 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:05:53,267 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:06:57,575 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:08:01,343 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:09:05,127 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:10:09,594 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:11:13,528 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:12:15,517 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:13:20,398 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:14:24,474 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:15:26,479 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:16:30,956 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:17:35,438 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:18:40,324 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:19:45,211 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:20:50,036 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:21:55,076 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:22:57,737 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:24:02,583 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:25:08,018 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:26:10,135 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:27:14,500 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:28:19,142 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:29:19,143 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:30:22,335 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:31:26,033 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:32:28,251 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:33:30,731 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:34:34,815 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:35:37,760 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:36:41,395 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:37:43,090 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:38:47,149 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:39:52,045 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:40:52,046 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:41:52,047 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:42:52,047 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:43:52,048 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:44:52,049 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:45:52,051 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:46:54,247 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:47:56,238 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:48:58,665 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:49:58,665 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:50:58,666 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:51:58,667 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:52:58,668 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:54:00,772 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:55:00,772 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:56:02,667 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:57:04,930 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:58:09,190 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 01:59:11,311 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:00:15,388 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:01:17,621 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:02:20,431 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:03:25,031 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:04:27,304 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:05:29,820 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 02:06:34,776 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:48:58,916 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:50:01,558 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:51:01,559 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:52:01,559 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:53:01,561 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:54:01,562 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:55:01,563 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:56:01,564 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:57:01,565 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:58:01,566 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 11:59:01,567 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:00:01,569 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:01:01,571 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:02:01,572 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:03:01,574 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:04:01,575 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:05:01,577 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:06:01,578 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 1
+2025-08-02 12:06:22,065 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 12:06:38,970 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 12:06:39,203 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 12:06:39,414 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 12:06:39,624 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 12:06:39,840 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 12:07:01,578 - TradingBotOrchestrator - INFO - Orchestration loop ended
+2025-08-02 12:07:01,584 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-02 12:07:02,049 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
+2025-08-02 15:09:27,404 - TradingBotOrchestrator - INFO - Starting Trading Bot Orchestrator...
+2025-08-02 15:09:28,791 - TradingBotOrchestrator - INFO - Data subscriptions setup complete
+2025-08-02 15:09:28,792 - TradingBotOrchestrator - INFO - Starting orchestration loop...
+2025-08-02 15:09:28,793 - TradingBotOrchestrator - INFO - Status - Streaming: True, Active Signals: 0, Data Buffers: 0
+2025-08-02 15:09:52,140 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 15:09:52,322 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 15:09:58,798 - TradingBotOrchestrator - INFO - Orchestration loop ended
+2025-08-02 15:10:37,828 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 15:10:37,974 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 15:10:38,143 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 15:10:38,297 - TradingBotOrchestrator - INFO - Received signal 2, initiating graceful shutdown...
+2025-08-02 15:11:23,932 - TradingBotOrchestrator - INFO - Stopping Trading Bot Orchestrator...
+2025-08-02 15:11:24,377 - TradingBotOrchestrator - INFO - Trading Bot Orchestrator stopped
